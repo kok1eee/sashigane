@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    background-image: url("templates/dokibazu.jpg");
+    background-size: 1080px 1920px;
+    font-family: "Hiragino Sans W8";
+    font-weight: 400;
+  }
+  .line {
+    position: absolute;
+    left: 0;
+    width: 1080px;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 80px;
+    line-height: 90px;
+    color: #ffffff;
+    -webkit-text-stroke: 8px #000000;
+    paint-order: stroke fill;
+  }
+  /* Pillow anchor="mm": center of each line sits at (540, y). */
+  .date  { top: 1423px; }
+  .line1 { top: 1561.5px; }
+  .line2 { top: 1671.5px; }
+  .line3 { top: 1781.5px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="line date" data-slot="date"></div>
+    <div class="line line1" data-slot="line1"></div>
+    <div class="line line2" data-slot="line2"></div>
+    <div class="line line3" data-slot="line3"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[package]
+name = "sashigane"
+version = "0.1.0"
+edition = "2024"
+description = "Render, check, and diff HTML/CSS image templates without a browser"
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+libjpeg-turbo-rs = "0.10"
+rayon = "1"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# `unstable` is only for building an ImageSource from libjpeg-turbo pixels.
+takumi = { version = "=2.24.1", features = ["from-html", "unstable"] }

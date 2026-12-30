@@ -1,0 +1,5 @@
+/target
+/examples/fonts/
+/examples/out*.png
+/examples/out*.jpg
+/examples/diff*.png
